@@ -2,7 +2,7 @@ import time
 
 # 显示Hello，张满
 # print("Hello，张满")
-name = "张满1"
+name = "张满"
 info = "你的名字是：" + name
 print(info)
 print("10s后本窗口自动关闭，开始倒计时...")
